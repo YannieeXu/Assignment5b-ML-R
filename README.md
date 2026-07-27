@@ -3,7 +3,7 @@
 An end-to-end machine learning project on the Iris dataset using R and the caret package.
 
 ## Contents
-Assignment5b-ML-R/
+\\nAssignment5b-ML-R/
 +-- manual/
 |   +-- ML_r.ipynb  # Hand-built R ML notebook
 |   +-- environment.yml
@@ -15,7 +15,7 @@ Assignment5b-ML-R/
 +-- README.md
 +-- REFLECTION.md
 
-## How to Run
+\\n## How to Run
 conda env create -f manual/environment.yml
 conda activate ml-r
 jupyter lab
