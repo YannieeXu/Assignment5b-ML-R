@@ -1,0 +1,13 @@
+name: ml-r
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - r-base=4.2
+  - r-caret
+  - r-ggplot2
+  - r-class
+  - r-gmodels
+  - r-e1071
+  - r-randomforest
+  - r-irkernel
