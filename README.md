@@ -1,9 +1,13 @@
-# Assignment 5b - Machine Learning in R
+﻿# Assignment 5b - Machine Learning in R
 
 An end-to-end machine learning project on the Iris dataset using R and the caret package.
 
+## Source
+Tutorial: https://machinelearningmastery.com/machine-learning-in-r-step-by-step/
+Author: Jason Brownlee
+
 ## Contents
-```
+\\\
 Assignment5b-ML-R/
 +-- manual/
 |   +-- ML_r.ipynb  # Hand-built R ML notebook
@@ -15,14 +19,14 @@ Assignment5b-ML-R/
 |   +-- README_AI.md
 +-- README.md
 +-- REFLECTION.md
-```
+\\\
 
 ## How to Run
 conda env create -f manual/environment.yml
 conda activate ml-r
 jupyter lab
 
-Then open manual/ML_r.ipynb.
+Then open manual/ML_r.ipynb (or ai/ML_r.ipynb for the AI version).
 
 ## Steps
 1. Load libraries
