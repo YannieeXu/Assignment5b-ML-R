@@ -9,6 +9,7 @@ dependencies:
   - r-class
   - r-kernlab
   - r-gmodels
+  - r-tidyr
   - r-e1071
   - r-randomforest
   - r-irkernel
